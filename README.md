@@ -1,0 +1,2 @@
+# ev
+yeni başlıyorum
